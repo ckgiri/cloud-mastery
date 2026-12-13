@@ -188,7 +188,7 @@ True False
 <summary>Answers</summary>
 
 1. A public IP is unique and reachable on the internet. A private IP only works inside a private network and is reused in many networks.
-2. 256.
+2. 256 addresses.
 3. It rewrites private source addresses to a public address and tracks replies so they reach the right device.
 4. Routers cannot tell which network an overlapping address belongs to.
 5. Every IPv4 address, meaning the whole internet.

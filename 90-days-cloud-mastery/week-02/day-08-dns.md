@@ -118,8 +118,8 @@ grep nameserver /etc/resolv.conf     # which resolver does my system use?
 ## 9. Expected Output
 
 ```text
-example.com.		347	IN	A	104.20.23.154
-example.com.		347	IN	A	172.66.147.243
+example.com.            347     IN      A       104.20.23.154
+example.com.            347     IN      A       172.66.147.243
 2606:4700:90c5:72db:f2ef:83e:ef6b:ff98
 10 smtp.google.com.
 elliott.ns.cloudflare.com.

@@ -132,11 +132,11 @@ LISTEN 0      5             0.0.0.0:8080       0.0.0.0:*    users:(("python3",pi
 Connection to localhost (127.0.0.1) 8080 port [tcp/http-alt] succeeded!
 nc: connect to localhost (127.0.0.1) port 8081 (tcp) failed: Connection refused
 Connection to example.com (172.66.147.243) 443 port [tcp/https] succeeded!
-ssh		22/tcp				# SSH Remote Login Protocol
-domain		53/tcp				# Domain Name Server
-domain		53/udp
-http		80/tcp		www		# WorldWideWeb HTTP
-https		443/tcp				# http protocol over TLS/SSL
+ssh             22/tcp                          # SSH Remote Login Protocol
+domain          53/tcp                          # Domain Name Server
+domain          53/udp
+http            80/tcp          www             # WorldWideWeb HTTP
+https           443/tcp                         # http protocol over TLS/SSL
 ```
 
 - `0.0.0.0:8080` with `python3`: the server listens on all interfaces, port 8080.
