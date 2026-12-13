@@ -1,115 +1,137 @@
+<div align="center">
+
 # Cloud Mastery
 
 **Understand. Build. Master.**
 
-Cloud Mastery is a free, open-source course for learning cloud engineering from zero.
-It explains how computers, networks, Linux, cloud platforms, automation, containers and architecture fit together.
-Every lesson uses simple English, real examples and commands you can run yourself.
+Learn cloud engineering from zero, in simple English, with commands you can run and projects you can show.
 
-> Cloud Mastery is about understanding, not memorizing.
+[![Docs checks](https://github.com/ckgiri/cloud-mastery/actions/workflows/docs.yml/badge.svg)](https://github.com/ckgiri/cloud-mastery/actions/workflows/docs.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-## Who is this for?
+[Start Day 1](90-days-cloud-mastery/week-01/day-01-how-computers-work.md) · [90-Day Roadmap](90-days-cloud-mastery/ROADMAP.md) · [Learning Paths](LEARNING-PATHS.md) · [Glossary](glossary/README.md)
 
-- Complete beginners who have never worked in IT.
-- Students learning cloud computing.
-- Developers moving into cloud or DevOps work.
-- System administrators moving to the cloud.
-- DevOps and cloud engineers who want stronger fundamentals.
-- Anyone preparing to become a cloud architect.
+</div>
 
-You do not need any prior knowledge. Every technical word is explained the first time it appears.
+---
 
-## Where to start
+## Why this course exists
 
-| If you are... | Start here |
+Most cloud material assumes you already know what a port, a subnet or a kernel is. Beginners copy commands, the commands work, and nothing is learned.
+
+Cloud Mastery starts one step earlier. Every lesson explains **what** a thing is, **why** it exists, and **how** it works, before you type a single command. Then you run real commands and compare your output with ours.
+
+Here is the style, taken from [Day 8: DNS](90-days-cloud-mastery/week-02/day-08-dns.md):
+
+> DNS helps your computer find the IP address of a website.
+>
+> DNS is like the contacts list on your phone. You tap "Mum" instead of remembering her phone number. Similarly, you type `google.com` instead of remembering its IP address.
+
+Then the lesson goes deeper: resolvers, record types, TTLs, a `dig +trace` walkthrough, and the subdomain takeover risk.
+
+## Who it is for
+
+| You are... | Start with |
 | --- | --- |
-| New to IT | [90 Days of Cloud Mastery, Day 1](90-days-cloud-mastery/week-01/day-01-how-computers-work.md) |
-| A developer | [Learning paths](LEARNING-PATHS.md), "Developer to cloud engineer" |
-| A sysadmin | [Learning paths](LEARNING-PATHS.md), "Sysadmin to cloud engineer" |
-| Looking for a project | [Projects](projects/README.md) |
+| New to IT, never used a terminal | [Day 1: How Computers Work](90-days-cloud-mastery/week-01/day-01-how-computers-work.md) |
+| A student learning cloud computing | [The 90-day program](90-days-cloud-mastery/README.md) |
+| A developer moving into cloud or DevOps | [Developer path](LEARNING-PATHS.md#path-2-developer-to-cloud-engineer) |
+| A sysadmin moving to the cloud | [Sysadmin path](LEARNING-PATHS.md#path-3-sysadmin-to-cloud-engineer) |
+| An engineer aiming for architect | [Architect path](LEARNING-PATHS.md#path-5-aspiring-cloud-architect) |
 
-## What is inside
+You need no prior knowledge. Every technical word is explained the first time it appears.
 
-### The 90-day program
+## Quick start
 
-[90 Days of Cloud Mastery](90-days-cloud-mastery/README.md) is a guided, day-by-day program.
-Each day takes 1 to 2 hours and ends with an exercise and five questions.
+1. Get a Linux terminal. On Windows, run `wsl --install -d Ubuntu` in an administrator PowerShell. Other systems: see the [Study Guide](90-days-cloud-mastery/STUDY-GUIDE.md#getting-a-linux-terminal).
+2. Copy the [Progress Tracker](90-days-cloud-mastery/PROGRESS-TRACKER.md) into your notes.
+3. Open [Day 1](90-days-cloud-mastery/week-01/day-01-how-computers-work.md) and type every command yourself.
 
-| Days | Topic |
-| --- | --- |
-| 1 to 15 | Foundations: computers, Linux, networking |
-| 16 to 30 | Cloud fundamentals: AWS, Google Cloud, Azure |
-| 31 to 45 | Infrastructure and automation: Terraform, Ansible |
-| 46 to 60 | Containers and DevOps: Docker, Kubernetes, CI/CD |
-| 61 to 75 | Security and production engineering |
-| 76 to 90 | Cloud architecture and a final project |
+Days 1 to 15 run on your own computer. You need no cloud account and no credit card.
 
-Ninety days gives you a solid start. Real skill comes from building things after that.
+## The 90-day program
 
-### Topic library
+```mermaid
+flowchart LR
+    A["Days 1-15<br/>Foundations"] --> B["Days 16-30<br/>Cloud fundamentals"]
+    B --> C["Days 31-45<br/>Infrastructure as code"]
+    C --> D["Days 46-60<br/>Containers and DevOps"]
+    D --> E["Days 61-75<br/>Security and production"]
+    E --> F["Days 76-90<br/>Architecture"]
+```
 
-The topic folders group lessons by subject. Use them as a reference after (or instead of) the 90-day program.
+| Days | Block | You will learn | Project | Status |
+| --- | --- | --- | --- | --- |
+| 1 to 15 | Foundations | CPU and RAM, Linux, IP, DNS, HTTP, ports, permissions, SSH, Bash | Deploy your first website | ✅ Lessons ready |
+| 16 to 30 | Cloud fundamentals | IaaS/PaaS/SaaS, regions, pricing, VMs, storage, VPCs, IAM on AWS, Google Cloud and Azure | Build your first cloud server | 🛠️ Next |
+| 31 to 45 | Infrastructure and automation | Terraform, state, modules, Ansible, Python | Automate infrastructure with Terraform | Planned |
+| 46 to 60 | Containers and DevOps | Docker, Kubernetes, Helm, GitHub Actions, deployments | Containerize and deploy an app | Planned |
+| 61 to 75 | Security and production | Encryption, secrets, Zero Trust, Prometheus, Grafana, SRE, FinOps | Build a monitoring platform | Planned |
+| 76 to 90 | Architecture | Three-tier, microservices, caching, queues, high availability, system design | Production-style e-commerce architecture | Planned |
 
-| # | Domain | What you learn |
+Each day takes 1 to 2 hours. Ninety days gives you a solid, practical start. Professional skill grows from building real things after that.
+
+### What a lesson looks like
+
+Every lesson follows the same 16-part [template](templates/LESSON-TEMPLATE.md):
+
+| Understand | Practise | Check |
 | --- | --- | --- |
-| 01 | [Foundations](01-foundations/README.md) | How computers, servers and the internet work |
-| 02 | [Networking](02-networking/README.md) | IP addresses, DNS, HTTP, firewalls, VPCs |
-| 03 | [Linux and Systems](03-linux-and-systems/README.md) | The operating system most servers run |
-| 04 | [Programming and Scripting](04-programming-and-scripting/README.md) | Bash, Python, YAML, JSON, Git |
-| 05 | [Cloud Fundamentals](05-cloud-fundamentals/README.md) | What the cloud is and how it is priced |
-| 06 | [Cloud Platforms](06-cloud-platforms/README.md) | AWS, Google Cloud and Azure services |
-| 07 | [Databases and Storage](07-databases-and-storage/README.md) | SQL, NoSQL, object storage, backups |
-| 08 | [Cloud Security](08-cloud-security/README.md) | IAM, encryption, secrets, Zero Trust |
-| 09 | [Infrastructure and Automation](09-infrastructure-and-automation/README.md) | Terraform and Ansible |
-| 10 | [Containers and Kubernetes](10-containers-and-kubernetes/README.md) | Docker, Kubernetes, Helm |
-| 11 | [DevOps and CI/CD](11-devops-and-cicd/README.md) | Pipelines, testing, deployments |
-| 12 | [Production Engineering](12-production-engineering/README.md) | Monitoring, SRE, cost control |
-| 13 | [Cloud Architecture](13-cloud-architecture/README.md) | Designing systems that scale |
-| 14 | [Real-World Engineering](14-real-world-engineering/README.md) | Case studies and troubleshooting |
-| 15 | [Career and Certifications](15-career-and-certifications/README.md) | Jobs, certifications, interviews |
+| Simple explanation | Practical example | Common mistakes |
+| Real-life example | Commands and code | Security and best practices |
+| Why we need it | Expected output, line by line | Hands-on exercise |
+| How it works, with a diagram | Real-world use | Five questions with hidden answers |
 
-### Practice
+## Topic library
 
-- [Projects](projects/README.md): six flagship projects, from a first website to an e-commerce architecture.
-- [Labs](labs/README.md): short, focused practice tasks.
-- [Cheatsheets](cheatsheets/README.md): one-page command references.
-- [Glossary](glossary/README.md): every term in plain English.
-- [Diagrams](diagrams/README.md): reusable architecture diagrams.
-- [Resources](resources/README.md): official documentation and free learning tools.
+Use these folders as a reference, alongside or after the program. Each one links to the lessons that cover its topics.
 
-## How each lesson works
+| | Domain | | Domain |
+| --- | --- | --- | --- |
+| 01 | [Foundations](01-foundations/README.md) | 09 | [Infrastructure and Automation](09-infrastructure-and-automation/README.md) |
+| 02 | [Networking](02-networking/README.md) | 10 | [Containers and Kubernetes](10-containers-and-kubernetes/README.md) |
+| 03 | [Linux and Systems](03-linux-and-systems/README.md) | 11 | [DevOps and CI/CD](11-devops-and-cicd/README.md) |
+| 04 | [Programming and Scripting](04-programming-and-scripting/README.md) | 12 | [Production Engineering](12-production-engineering/README.md) |
+| 05 | [Cloud Fundamentals](05-cloud-fundamentals/README.md) | 13 | [Cloud Architecture](13-cloud-architecture/README.md) |
+| 06 | [Cloud Platforms](06-cloud-platforms/README.md) | 14 | [Real-World Engineering](14-real-world-engineering/README.md) |
+| 07 | [Databases and Storage](07-databases-and-storage/README.md) | 15 | [Career and Certifications](15-career-and-certifications/README.md) |
+| 08 | [Cloud Security](08-cloud-security/README.md) | | |
 
-Every lesson follows the same order:
+More: [Projects](projects/README.md) · [Labs](labs/README.md) · [Cheatsheets](cheatsheets/README.md) · [Diagrams](diagrams/README.md) · [Resources](resources/README.md)
 
-1. A simple explanation and an everyday example.
-2. Why the technology exists.
-3. How it works, step by step.
-4. Commands or code you can run, with the expected output.
-5. Common mistakes and security advice.
-6. A hands-on exercise and five knowledge-check questions.
+## How we keep it accurate
 
-See the [lesson template](templates/LESSON-TEMPLATE.md) for the full structure.
+- **Commands are tested.** Lessons were run on Ubuntu 22.04. Anything we could not run is marked `Untested` with the reason.
+- **Output is real.** Expected output comes from real runs, with usernames and secrets replaced.
+- **Official docs come first.** Lessons link to AWS, Google Cloud, Azure, Ubuntu and MDN documentation.
+- **Costs are visible.** Paid labs show a cost warning before the first command and end with cleanup steps.
+- **CI checks every change.** GitHub Actions runs Markdown lint, spell check and link check on each pull request.
 
-## A note on cloud costs
+## FAQ
 
-Cloud providers charge money for many resources.
-Labs that can cost money show a cost warning before the first command.
-Every lab ends with cleanup steps that delete what you created.
-Days 1 to 15 run entirely on your own computer and cost nothing.
+**Do I need to pay for anything?**
+Days 1 to 21 are free. From Day 22 you use cloud free tiers. Every lab says what could cost money and how to delete it afterwards.
 
-## Status
+**AWS, Google Cloud or Azure?**
+All three. Concepts are taught once, then each provider's version is shown. The [service comparison](06-cloud-platforms/README.md) maps equivalent services.
 
-This project is under active development. See [PROJECT-PROGRESS.md](PROJECT-PROGRESS.md) for what is finished and what is next, and [ROADMAP.md](ROADMAP.md) for the plan.
+**Will this prepare me for certifications?**
+It covers the concepts behind the entry-level exams (AWS Cloud Practitioner, Google Cloud Digital Leader, Azure AZ-900). See [Career and Certifications](15-career-and-certifications/README.md).
+
+**Is it finished?**
+Not yet. Lessons are written in tested batches. Progress is tracked in [PROJECT-PROGRESS.md](PROJECT-PROGRESS.md) and the plan is in [ROADMAP.md](ROADMAP.md).
 
 ## Contributing
 
-Corrections, new lessons and better examples are welcome.
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
-Report security problems through [SECURITY.md](SECURITY.md).
+Found a wrong command, a broken link or a confusing sentence? [Open an issue](https://github.com/ckgiri/cloud-mastery/issues/new/choose). Engineers, students and teachers are all welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
+
+Report security problems privately through [SECURITY.md](SECURITY.md). Everyone follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+If this course helps you, star the repository so other learners can find it.
 
 ## License
 
-Code and content are released under the [MIT License](LICENSE).
-Third-party material keeps its own license and is credited where it is used.
+[MIT](LICENSE). Third-party material keeps its own license and is credited where used.
 
-Maintained by C.K. Giri.
+Maintained by [C.K. Giri](https://github.com/ckgiri).
