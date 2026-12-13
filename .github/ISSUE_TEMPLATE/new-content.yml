@@ -1,0 +1,29 @@
+name: New lesson, lab or project
+description: Propose new content before writing it.
+labels: [new-content]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Topic
+    validations:
+      required: true
+  - type: input
+    id: domain
+    attributes:
+      label: Domain folder
+      placeholder: 02-networking
+  - type: textarea
+    id: outline
+    attributes:
+      label: Short outline
+      description: What will the learner understand or build?
+    validations:
+      required: true
+  - type: dropdown
+    id: cost
+    attributes:
+      label: Does it create paid cloud resources?
+      options: ["No", "Yes, free tier only", "Yes, small cost"]
+    validations:
+      required: true

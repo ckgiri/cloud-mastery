@@ -1,0 +1,31 @@
+name: Content error
+description: Report a wrong fact, broken command, broken link or confusing explanation.
+labels: [content-error]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File
+      description: Path or link to the lesson.
+      placeholder: 90-days-cloud-mastery/week-02/day-08-dns.md
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Problem type
+      options:
+        - Wrong fact
+        - Command does not work
+        - Broken link
+        - Confusing explanation
+        - Typo
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong?
+      description: Paste the command, the output you saw and your OS version if relevant.
+    validations:
+      required: true
