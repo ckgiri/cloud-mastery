@@ -1,0 +1,6 @@
+{
+  "version": "0.2",
+  "language": "en,en-GB",
+  "ignorePaths": ["node_modules/**", "**/*.yml"],
+  "words": ["ANAME", "azureuser", "burstable", "cftuv", "cheatsheet", "Cheatsheets", "ckgiri", "cpus", "distros", "DMARC", "DNSSEC", "dnsutils", "Dockerfiles", "dosa", "drwxr", "Giri", "iostat", "journalctl", "licence", "licences", "loadavg", "LUKS", "masala", "Mbps", "mdev", "myshop", "mysqld", "Neighbours", "newgrp", "noall", "noout", "nslookup", "onlink", "pcent", "pgrep", "pipefail", "pmtu", "Practise", "practises", "QUIC", "resends", "resolv", "rwxr", "shellcheck", "Subnetting", "testuser", "tlnp", "tracepath", "traceroute", "tracert", "tuln", "tulnp", "UEFI", "userdel", "usermod", "virt", "webdev"]
+}
