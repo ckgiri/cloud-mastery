@@ -4,7 +4,7 @@
   // Lessons repeat headings like "Answers" in different sections.
   "MD024": { "siblings_only": true },
   // Allow <details> for hidden answers.
-  "MD033": { "allowed_elements": ["details", "summary", "br"] },
+  "MD033": { "allowed_elements": ["details", "summary", "br", "div"] },
   // Lesson files start with front links before the H1 in some cases.
   "MD041": false
 }
