@@ -261,7 +261,7 @@ exit=1
 - Quote variables and check scripts with ShellCheck.
 - Scripts are the first step to automation. Cron runs them on a schedule.
 
-You have finished the foundations. Put it all together in [Project 1: Deploy Your First Website](../../projects/01-deploy-your-first-website/README.md).
+You have finished the foundations. Next, put it all together in Project 1: Deploy Your First Website (coming soon, see [projects](../../projects/README.md)).
 
 ## 16. Further Learning
 

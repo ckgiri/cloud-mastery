@@ -10,6 +10,6 @@
 | 20 | Cloud pricing, free tiers and budget alerts | Planned |
 | 21 | The shared responsibility model | Planned |
 
-After Day 15, complete [Project 1: Deploy Your First Website](../../projects/01-deploy-your-first-website/README.md).
+After Day 15, complete Project 1: Deploy Your First Website (coming soon).
 
 Scripts used in this week live in [scripts/](scripts/).

@@ -26,7 +26,7 @@ Goal: understand the computer, the operating system and the network that every c
 | 14 | [Virtualization](week-02/day-14-virtualization.md) | Explain virtual machines and hypervisors |
 | 15 | [Bash scripting basics](week-03/day-15-bash-scripting-basics.md) | Write a script that checks a server's health |
 
-Project: [Deploy Your First Website](../projects/01-deploy-your-first-website/README.md).
+Project 1: Deploy Your First Website (coming soon).
 
 ## Days 16 to 30: Cloud Fundamentals
 
