@@ -26,5 +26,7 @@ The [full roadmap](ROADMAP.md) lists all 90 days.
 | --- | --- | --- |
 | [Week 1](week-01/README.md) | 1 to 7 | Computers, Linux basics, the internet |
 | [Week 2](week-02/README.md) | 8 to 14 | DNS, HTTP, ports, Linux administration, SSH, virtualization |
-| [Week 3](week-03/README.md) | 15 to 21 | Bash scripting, then cloud fundamentals |
-| Weeks 4 to 13 | 22 to 90 | Written in batches. See the [roadmap](ROADMAP.md). |
+| [Week 3](week-03/README.md) | 15 to 21 | Bash scripting and cloud fundamentals |
+| [Week 4](week-04/README.md) | 22 to 28 | Cloud account, VMs, storage, VPCs, firewalls, IAM, databases |
+| [Week 5](week-05/README.md) | 29 to 35 | Serverless, provider comparison, start of Infrastructure as Code |
+| Weeks 6 to 13 | 36 to 90 | Written in batches. See the [roadmap](ROADMAP.md). |
