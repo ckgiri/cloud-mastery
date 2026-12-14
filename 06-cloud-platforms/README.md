@@ -20,10 +20,19 @@ Service-by-service guides for the three largest providers, plus comparisons. Ser
 
 "Equivalent" means they solve the same problem. Limits, pricing and features differ.
 
+## Lessons
+
+| Topic | Lesson |
+| --- | --- |
+| VMs on all three providers | [Day 23](../90-days-cloud-mastery/week-04/day-23-virtual-machines-in-the-cloud.md) |
+| Firewalls compared | [Day 26](../90-days-cloud-mastery/week-04/day-26-cloud-firewalls.md) |
+| IAM compared | [Day 27](../90-days-cloud-mastery/week-04/day-27-cloud-iam.md) |
+| Comparing AWS, Google Cloud and Azure | [Day 30](../90-days-cloud-mastery/week-05/day-30-comparing-cloud-providers.md) |
+
 ## Planned
 
 - One folder per provider: `aws/`, `google-cloud/`, `azure/`.
-- A multi-cloud comparison guide (Day 30).
+- Deeper service guides per provider.
 
 ## Official documentation
 
