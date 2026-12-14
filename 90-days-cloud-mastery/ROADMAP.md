@@ -34,21 +34,21 @@ Goal: understand what the cloud sells and use the three big providers safely.
 
 | Day | Lesson |
 | --- | --- |
-| 16 | What is cloud computing, and why companies use it |
-| 17 | IaaS, PaaS and SaaS |
-| 18 | Public, private and hybrid cloud |
-| 19 | Regions and availability zones |
-| 20 | Cloud pricing, free tiers and budget alerts |
-| 21 | The shared responsibility model |
-| 22 | Creating cloud accounts safely: MFA, root user, billing alarms |
-| 23 | Compute: virtual machines in the cloud (EC2, Compute Engine, Azure VMs) |
-| 24 | Storage: object, block and file storage (S3, Cloud Storage, Blob Storage) |
-| 25 | Cloud networking: VPCs, subnets and route tables |
-| 26 | Firewalls in the cloud: security groups and firewall rules |
-| 27 | Identity in the cloud: IAM users, roles and policies |
-| 28 | Managed databases (RDS, Cloud SQL, Azure SQL) |
-| 29 | Serverless functions (Lambda, Cloud Run functions, Azure Functions) |
-| 30 | Comparing AWS, Google Cloud and Azure |
+| 16 | [What is cloud computing, and why companies use it](week-03/day-16-what-is-cloud-computing.md) |
+| 17 | [IaaS, PaaS and SaaS](week-03/day-17-iaas-paas-saas.md) |
+| 18 | [Public, private and hybrid cloud](week-03/day-18-public-private-hybrid-cloud.md) |
+| 19 | [Regions and availability zones](week-03/day-19-regions-and-availability-zones.md) |
+| 20 | [Cloud pricing, free tiers and budget alerts](week-03/day-20-cloud-pricing-and-budgets.md) |
+| 21 | [The shared responsibility model](week-03/day-21-shared-responsibility-model.md) |
+| 22 | [Creating cloud accounts safely: MFA, root user, billing alarms](week-04/day-22-creating-cloud-accounts-safely.md) |
+| 23 | [Compute: virtual machines in the cloud (EC2, Compute Engine, Azure VMs)](week-04/day-23-virtual-machines-in-the-cloud.md) |
+| 24 | [Storage: object, block and file storage (S3, Cloud Storage, Blob Storage)](week-04/day-24-cloud-storage.md) |
+| 25 | [Cloud networking: VPCs, subnets and route tables](week-04/day-25-cloud-networking-vpcs.md) |
+| 26 | [Firewalls in the cloud: security groups and firewall rules](week-04/day-26-cloud-firewalls.md) |
+| 27 | [Identity in the cloud: IAM users, roles and policies](week-04/day-27-cloud-iam.md) |
+| 28 | [Managed databases (RDS, Cloud SQL, Azure SQL)](week-04/day-28-managed-databases.md) |
+| 29 | [Serverless functions (Lambda, Cloud Run functions, Azure Functions)](week-05/day-29-serverless-functions.md) |
+| 30 | [Comparing AWS, Google Cloud and Azure](week-05/day-30-comparing-cloud-providers.md) |
 
 Project 2: Build Your First Cloud Server.
 
