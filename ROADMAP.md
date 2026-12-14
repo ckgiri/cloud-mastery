@@ -14,9 +14,9 @@ This roadmap shows how Cloud Mastery will grow. Detailed status lives in [PROJEC
 | Phase | Goal | Main output | Status |
 | --- | --- | --- | --- |
 | 1. Foundation | Repository structure, templates, community files | README, templates, CI checks | Done |
-| 2. Curriculum | 90-day roadmap and Days 1 to 15 | 15 lessons, Project 1 | Done |
-| 3. Cloud fundamentals | Days 16 to 30 | Cloud concepts, AWS, Google Cloud, Azure, Project 2 | Next |
-| 4. Automation and DevOps | Days 31 to 60 | Terraform, Ansible, Docker, Kubernetes, CI/CD, Projects 3 and 4 | Planned |
+| 2. Curriculum | 90-day roadmap and Days 1 to 15 | 15 lessons, Project 1 | Lessons done, Project 1 pending |
+| 3. Cloud fundamentals | Days 16 to 30 | Cloud concepts, AWS, Google Cloud, Azure, Project 2 | Lessons done, Project 2 next |
+| 4. Automation and DevOps | Days 31 to 60 | Terraform, Ansible, Docker, Kubernetes, CI/CD, Projects 3 and 4 | Next |
 | 5. Production engineering | Days 61 to 75 | Security, monitoring, SRE, FinOps, Project 5 | Planned |
 | 6. Architecture | Days 76 to 90 | Architecture lessons, system design, Project 6 | Planned |
 | 7. Validation | Whole repository | Link, spelling and technical review | Ongoing |

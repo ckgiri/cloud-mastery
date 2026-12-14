@@ -64,8 +64,8 @@ flowchart LR
 | Days | Block | You will learn | Project | Status |
 | --- | --- | --- | --- | --- |
 | 1 to 15 | Foundations | CPU and RAM, Linux, IP, DNS, HTTP, ports, permissions, SSH, Bash | Deploy your first website | ✅ Lessons ready |
-| 16 to 30 | Cloud fundamentals | IaaS/PaaS/SaaS, regions, pricing, VMs, storage, VPCs, IAM on AWS, Google Cloud and Azure | Build your first cloud server | 🛠️ Next |
-| 31 to 45 | Infrastructure and automation | Terraform, state, modules, Ansible, Python | Automate infrastructure with Terraform | Planned |
+| 16 to 30 | Cloud fundamentals | IaaS/PaaS/SaaS, regions, pricing, VMs, storage, VPCs, IAM on AWS, Google Cloud and Azure | Build your first cloud server | ✅ Lessons ready |
+| 31 to 45 | Infrastructure and automation | Terraform, state, modules, Ansible, Python | Automate infrastructure with Terraform | 🛠️ Next |
 | 46 to 60 | Containers and DevOps | Docker, Kubernetes, Helm, GitHub Actions, deployments | Containerize and deploy an app | Planned |
 | 61 to 75 | Security and production | Encryption, secrets, Zero Trust, Prometheus, Grafana, SRE, FinOps | Build a monitoring platform | Planned |
 | 76 to 90 | Architecture | Three-tier, microservices, caching, queues, high availability, system design | Production-style e-commerce architecture | Planned |
