@@ -2,7 +2,7 @@
 
 > **Day:** 22 of 90 · **Time:** 90 minutes · **Level:** Beginner
 > **Previous:** [Day 21](../week-03/day-21-shared-responsibility-model.md) · **Next:** [Day 23: Virtual Machines in the Cloud](day-23-virtual-machines-in-the-cloud.md)
-
+>
 > **Cost warning:** creating an account is free, but every provider asks for a payment card. Follow every step in this lesson, especially the budget alert, before you create any resource.
 
 ## Learning Objectives

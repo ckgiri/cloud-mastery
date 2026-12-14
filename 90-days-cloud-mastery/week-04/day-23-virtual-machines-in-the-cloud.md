@@ -2,7 +2,7 @@
 
 > **Day:** 23 of 90 · **Time:** 90 minutes · **Level:** Beginner
 > **Previous:** [Day 22](day-22-creating-cloud-accounts-safely.md) · **Next:** [Day 24: Cloud Storage](day-24-cloud-storage.md)
-
+>
 > **Cost warning:** this lab creates one small virtual machine. Small instance types may be covered by your provider's free tier or credits. Outside them, a small VM costs a few cents per hour. Follow the cleanup steps at the end the same day.
 
 ## Learning Objectives
